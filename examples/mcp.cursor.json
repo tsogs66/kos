@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kos": {
+      "command": "npx",
+      "args": ["tsx", "src/cli.ts", "serve"],
+      "cwd": "${workspaceFolder}",
+      "env": {}
+    }
+  }
+}

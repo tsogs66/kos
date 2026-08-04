@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+.kos/
+*.db
+*.db-journal
+vaults/
+test-output/
+.vscode/
+.idea/
+*.tgz

@@ -1,0 +1,59 @@
+version: 1
+token_budget: 8000
+default_access: internal
+allowed_access:
+  - public
+  - internal
+never_auto_load:
+  - 00 - System/Reports
+  - 00 - System/State
+  - 00 - System/Linked Sources
+  - 00 - System/Installation
+  - 09 - Attachments
+  - 99 - Archive
+  - .kos/drafts
+bundles:
+  quick:
+    - AGENTS.md
+    - me.md
+  normal:
+    - AGENTS.md
+    - me.md
+    - memory.md
+    - handoff.md
+    - CONTEXT-POLICY.md
+  project:
+    - AGENTS.md
+    - me.md
+    - memory.md
+    - handoff.md
+    - CONTEXT-POLICY.md
+    - 02 - Projects/Active
+  architecture:
+    - AGENTS.md
+    - me.md
+    - CONTEXT-POLICY.md
+    - ARCHITECTURE.md
+    - handoff.md
+  design:
+    - AGENTS.md
+    - me.md
+    - CONTEXT-POLICY.md
+    - DESIGN.md
+    - handoff.md
+  product:
+    - AGENTS.md
+    - me.md
+    - CONTEXT-POLICY.md
+    - PRODUCT.md
+    - handoff.md
+  business:
+    - AGENTS.md
+    - me.md
+    - CONTEXT-POLICY.md
+    - 01 - Business/Business-MOC.md
+    - handoff.md
+  custom:
+    - AGENTS.md
+    - me.md
+    - CONTEXT-POLICY.md

@@ -1,0 +1,8 @@
+Knowledge OS (kos)
+Copyright 2026 tsogs66
+
+This product includes ideas and IA patterns inspired by the Knowledge OS
+Starter Kit (kravetech/kos-starter-kit), licensed under Apache-2.0.
+Markdown vault contracts (domains, AGENTS.md progressive loading, privacy
+defaults) are adapted; the local runtime, context compiler, index, CLI,
+and MCP bridge are original work.
